@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <rect width="1600" height="1100" fill="#fffdf6"/>
+  <rect x="24" y="24" width="1552" height="1052" rx="18" fill="none" stroke="#176044" stroke-width="6"/>
+  <style>
+    .title{font:700 52px Georgia,serif;fill:#176044}.sub{font:700 22px Arial,sans-serif;fill:#176044;letter-spacing:1px}.heading{font:700 29px Georgia,serif;fill:#b64a3c}.heading2{font:700 29px Georgia,serif;fill:#176044}.body{font:20px Arial,sans-serif;fill:#243d32}.small{font:17px Arial,sans-serif;fill:#3d5348}.box{fill:#fffefa;stroke:#315b48;stroke-width:3}.node{fill:#e4f2e2;stroke:#176044;stroke-width:2}.arrow{stroke:#176044;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#176044"/></marker></defs>
+  <text x="800" y="88" text-anchor="middle" class="title">COURSE FILE MANAGEMENT SYSTEM</text>
+  <text x="800" y="128" text-anchor="middle" class="sub">STUDENT MARKS MANAGEMENT MODULE</text>
+  <text x="80" y="170" class="small">Mini Project Poster</text><text x="1230" y="170" class="small">Department of CSE (AI &amp; ML)</text>
+
+  <rect x="65" y="205" width="460" height="292" rx="16" class="box"/>
+  <text x="90" y="250" class="heading">PROBLEM STATEMENT</text>
+  <text x="92" y="290" class="body"><tspan x="92" dy="0">Manual marks registers and separate Excel files</tspan><tspan x="92" dy="31">make marks consolidation time-consuming.</tspan><tspan x="92" dy="42">• Repeated total and percentage calculations</tspan><tspan x="92" dy="31">• Risk of arithmetic and data-entry errors</tspan><tspan x="92" dy="31">• Difficulty preparing the final marks sheet</tspan></text>
+
+  <rect x="1075" y="205" width="460" height="292" rx="16" class="box"/>
+  <text x="1100" y="250" class="heading2">TECHNOLOGY USED</text>
+  <text x="1102" y="292" class="body"><tspan x="1102" dy="0">• HTML, CSS and JavaScript</tspan><tspan x="1102" dy="32">• Vite frontend development tool</tspan><tspan x="1102" dy="32">• SheetJS XLSX library</tspan><tspan x="1102" dy="32">• Excel import and export (.xlsx)</tspan><tspan x="1102" dy="32">• Browser-based marks calculation</tspan></text>
+
+  <rect x="560" y="205" width="480" height="292" rx="16" class="box"/>
+  <text x="800" y="250" text-anchor="middle" class="heading2">SYSTEM ARCHITECTURE</text>
+  <rect x="605" y="286" width="105" height="45" rx="8" class="node"/><text x="657" y="315" text-anchor="middle" class="small">User Login</text>
+  <rect x="755" y="286" width="130" height="45" rx="8" class="node"/><text x="820" y="315" text-anchor="middle" class="small">Marks Manager</text>
+  <rect x="925" y="286" width="75" height="45" rx="8" class="node"/><text x="962" y="315" text-anchor="middle" class="small">Excel</text>
+  <path d="M710 308h40M885 308h37" class="arrow"/>
+  <rect x="620" y="382" width="145" height="45" rx="8" class="node"/><text x="692" y="411" text-anchor="middle" class="small">Manual Entry</text>
+  <rect x="810" y="382" width="145" height="45" rx="8" class="node"/><text x="882" y="411" text-anchor="middle" class="small">Calculation Engine</text>
+  <path d="M820 331v42h-128v9M820 331v42h62" class="arrow"/>
+  <path d="M955 405h48" class="arrow"/><text x="955" y="450" text-anchor="middle" class="small">Downloadable Excel Report</text>
+
+  <rect x="65" y="530" width="460" height="485" rx="16" class="box"/>
+  <text x="90" y="575" class="heading">EXISTING SYSTEM</text>
+  <text x="92" y="616" class="body"><tspan x="92" dy="0">• Marks are recorded in paper registers or</tspan><tspan x="92" dy="30">  separate spreadsheets.</tspan><tspan x="92" dy="34">• Faculty calculate totals and percentages</tspan><tspan x="92" dy="30">  manually for every student.</tspan><tspan x="92" dy="34">• Final sheets require repeated checking.</tspan></text>
+  <text x="92" y="800" class="heading">DISADVANTAGES</text>
+  <text x="92" y="840" class="body"><tspan x="92" dy="0">• More time and manual effort</tspan><tspan x="92" dy="31">• Calculation and copying errors</tspan><tspan x="92" dy="31">• Inconsistent sheet formats</tspan><tspan x="92" dy="31">• Difficult report preparation</tspan></text>
+
+  <rect x="560" y="530" width="480" height="485" rx="16" class="box"/>
+  <text x="800" y="575" text-anchor="middle" class="heading2">PROPOSED SYSTEM</text>
+  <text x="590" y="618" class="body"><tspan x="590" dy="0">The web application provides a focused workflow:</tspan><tspan x="590" dy="40">1. Log in with username and password</tspan><tspan x="590" dy="32">2. Enter student marks manually or upload Excel</tspan><tspan x="590" dy="32">3. Configure maximum marks for assessments</tspan><tspan x="590" dy="32">4. Calculate total marks automatically</tspan><tspan x="590" dy="32">5. Calculate percentage automatically</tspan><tspan x="590" dy="32">6. Download the final marks register as Excel</tspan></text>
+  <rect x="590" y="857" width="420" height="105" rx="12" fill="#e4f2e2" stroke="#176044" stroke-width="2"/>
+  <text x="800" y="898" text-anchor="middle" class="heading2">FORMULAS</text>
+  <text x="800" y="930" text-anchor="middle" class="small">Total = IA1 + IA2 + Assignment + Activity + SEE</text>
+  <text x="800" y="954" text-anchor="middle" class="small">Percentage = (Total / Maximum Marks) × 100</text>
+
+  <rect x="1075" y="530" width="460" height="485" rx="16" class="box"/>
+  <text x="1100" y="575" class="heading2">EXPECTED OUTCOME</text>
+  <text x="1102" y="616" class="body"><tspan x="1102" dy="0">• Faster marks entry and updates</tspan><tspan x="1102" dy="32">• Accurate totals and percentages</tspan><tspan x="1102" dy="32">• Excel sheet upload support</tspan><tspan x="1102" dy="32">• Downloadable final marks register</tspan><tspan x="1102" dy="32">• Reduced manual calculation errors</tspan></text>
+  <text x="1100" y="818" class="heading">SAMPLE RESULT</text>
+  <rect x="1100" y="848" width="380" height="105" fill="#f6faf5" stroke="#a7c6ae" stroke-width="2"/>
+  <text x="1120" y="878" class="small">Aarav Kumar</text><rect x="1260" y="861" width="155" height="18" fill="#176044"/><text x="1430" y="878" class="small">86%</text>
+  <text x="1120" y="913" class="small">Diya S</text><rect x="1260" y="896" width="142" height="18" fill="#5d9b70"/><text x="1420" y="913" class="small">79%</text>
+  <text x="1120" y="948" class="small">Ishaan R</text><rect x="1260" y="931" width="164" height="18" fill="#176044"/><text x="1440" y="948" class="small">91%</text>
+  <text x="800" y="1050" text-anchor="middle" class="sub">LOGIN • ENTER MARKS • CALCULATE • DOWNLOAD EXCEL</text>
+</svg>

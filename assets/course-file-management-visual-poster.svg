@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <defs>
+    <marker id="arr" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="#176044"/></marker>
+    <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#143d2e" flood-opacity=".12"/></filter>
+  </defs>
+  <style>
+    .bg{fill:#fffdf6}.border{fill:none;stroke:#176044;stroke-width:6}.title{font:700 50px Georgia,serif;fill:#176044}.sub{font:700 20px Arial,sans-serif;letter-spacing:2px;fill:#557563}.section{font:700 25px Georgia,serif;fill:#176044}.label{font:700 17px Arial,sans-serif;fill:#18382d}.tiny{font:15px Arial,sans-serif;fill:#50675a}.node{fill:#eff8ed;stroke:#176044;stroke-width:3}.node2{fill:#fff4df;stroke:#d0922c;stroke-width:3}.node3{fill:#eef5fb;stroke:#4680a1;stroke-width:3}.arrow{stroke:#176044;stroke-width:4;fill:none;marker-end:url(#arr)}.card{fill:#fffefa;stroke:#cadbc9;stroke-width:2}
+  </style>
+  <rect width="1600" height="1100" class="bg"/><rect x="25" y="25" width="1550" height="1050" rx="22" class="border"/>
+  <text x="800" y="85" text-anchor="middle" class="title">COURSE FILE MANAGEMENT SYSTEM</text>
+  <text x="800" y="120" text-anchor="middle" class="sub">STUDENT MARKS MANAGEMENT MODULE</text>
+
+  <rect x="68" y="165" width="420" height="248" rx="18" class="card" filter="url(#shadow)"/>
+  <text x="278" y="208" text-anchor="middle" class="section">PROBLEM</text>
+  <circle cx="150" cy="285" r="42" fill="#fbe5df"/><path d="M150 259v34m0 18v2" stroke="#b94f3c" stroke-width="8" stroke-linecap="round"/><text x="150" y="354" text-anchor="middle" class="label">Manual errors</text>
+  <circle cx="278" cy="285" r="42" fill="#fff2d9"/><circle cx="278" cy="285" r="22" fill="none" stroke="#cf8d25" stroke-width="5"/><path d="M278 270v17l12 8" fill="none" stroke="#cf8d25" stroke-width="5" stroke-linecap="round"/><text x="278" y="354" text-anchor="middle" class="label">Time delay</text>
+  <circle cx="406" cy="285" r="42" fill="#e5eef6"/><rect x="385" y="260" width="42" height="50" rx="3" fill="none" stroke="#4d87aa" stroke-width="5"/><path d="M393 275h26m-26 13h26m-26 13h16" stroke="#4d87aa" stroke-width="4"/><text x="406" y="354" text-anchor="middle" class="label">File mismatch</text>
+  <text x="278" y="376" text-anchor="middle" class="tiny">Manual records make marks processing slow,</text><text x="278" y="394" text-anchor="middle" class="tiny">error-prone, and difficult to consolidate.</text><text x="278" y="412" text-anchor="middle" class="tiny">Faculty must repeatedly verify totals and</text><text x="278" y="430" text-anchor="middle" class="tiny">percentages before preparing final reports.</text>
+
+  <rect x="1112" y="165" width="420" height="248" rx="18" class="card" filter="url(#shadow)"/>
+  <text x="1322" y="208" text-anchor="middle" class="section">KEY OUTPUT</text>
+  <rect x="1152" y="250" width="130" height="112" rx="12" class="node"/><text x="1217" y="291" text-anchor="middle" class="label">Automatic</text><text x="1217" y="318" text-anchor="middle" class="label">Total</text>
+  <rect x="1362" y="250" width="130" height="112" rx="12" class="node"/><text x="1427" y="291" text-anchor="middle" class="label">Automatic</text><text x="1427" y="318" text-anchor="middle" class="label">Percentage</text>
+  <path d="M1285 306h71" class="arrow"/>
+  <text x="1322" y="380" text-anchor="middle" class="tiny">The system calculates total marks and</text><text x="1322" y="398" text-anchor="middle" class="tiny">percentage immediately after marks entry.</text><text x="1322" y="416" text-anchor="middle" class="tiny">A final Excel marks register is generated</text><text x="1322" y="434" text-anchor="middle" class="tiny">after all calculations are completed.</text>
+
+  <rect x="530" y="165" width="540" height="785" rx="20" fill="#f8fcf7" stroke="#95bd9b" stroke-width="3"/>
+  <text x="800" y="210" text-anchor="middle" class="section">SYSTEM WORKFLOW</text>
+  <rect x="690" y="240" width="220" height="62" rx="12" class="node"/><text x="800" y="278" text-anchor="middle" class="label">1. USER LOGIN</text>
+  <path d="M800 304v45" class="arrow"/>
+  <rect x="635" y="356" width="160" height="68" rx="12" class="node2"/><text x="715" y="386" text-anchor="middle" class="label">2A. MANUAL</text><text x="715" y="408" text-anchor="middle" class="tiny">Marks entry</text>
+  <rect x="805" y="356" width="160" height="68" rx="12" class="node3"/><text x="885" y="386" text-anchor="middle" class="label">2B. EXCEL</text><text x="885" y="408" text-anchor="middle" class="tiny">Upload sheet</text>
+  <path d="M800 349l-81 0" class="arrow"/><path d="M800 349l81 0" class="arrow"/>
+  <path d="M715 426v54h79" class="arrow"/><path d="M885 426v54h-79" class="arrow"/>
+  <rect x="660" y="487" width="280" height="70" rx="12" class="node"/><text x="800" y="517" text-anchor="middle" class="label">3. VALIDATE MARKS</text><text x="800" y="540" text-anchor="middle" class="tiny">Maximum marks check</text>
+  <path d="M800 559v46" class="arrow"/>
+  <rect x="660" y="612" width="280" height="70" rx="12" class="node"/><text x="800" y="642" text-anchor="middle" class="label">4. CALCULATE RESULTS</text><text x="800" y="665" text-anchor="middle" class="tiny">Total + percentage</text>
+  <path d="M800 684v46" class="arrow"/>
+  <rect x="660" y="737" width="280" height="70" rx="12" class="node"/><text x="800" y="767" text-anchor="middle" class="label">5. DOWNLOAD EXCEL</text><text x="800" y="790" text-anchor="middle" class="tiny">Final marks register</text>
+  <text x="800" y="862" text-anchor="middle" class="tiny">Users can enter marks directly or import an existing Excel sheet.</text><text x="800" y="884" text-anchor="middle" class="tiny">The workflow validates data, updates results, and prepares the final report.</text><text x="800" y="914" text-anchor="middle" class="sub">LOGIN → ENTER → CALCULATE → EXPORT</text>
+
+  <rect x="68" y="448" width="420" height="502" rx="18" class="card" filter="url(#shadow)"/>
+  <text x="278" y="492" text-anchor="middle" class="section">MODULES</text>
+  <rect x="110" y="530" width="336" height="72" rx="12" class="node"/><text x="278" y="575" text-anchor="middle" class="label">LOGIN ACCESS</text>
+  <path d="M278 604v36" class="arrow"/>
+  <rect x="110" y="647" width="336" height="72" rx="12" class="node2"/><text x="278" y="692" text-anchor="middle" class="label">MARKS REGISTER</text>
+  <path d="M278 721v36" class="arrow"/>
+  <rect x="110" y="764" width="336" height="72" rx="12" class="node3"/><text x="278" y="809" text-anchor="middle" class="label">EXCEL IMPORT / EXPORT</text>
+  <text x="278" y="862" text-anchor="middle" class="tiny">The application keeps every task in one focused</text><text x="278" y="881" text-anchor="middle" class="tiny">workspace for simple and quick marks processing.</text><text x="278" y="900" text-anchor="middle" class="tiny">Faculty can edit student details, configure</text><text x="278" y="919" text-anchor="middle" class="tiny">maximum marks, and export the completed register.</text>
+
+  <rect x="1112" y="448" width="420" height="502" rx="18" class="card" filter="url(#shadow)"/>
+  <text x="1322" y="492" text-anchor="middle" class="section">BENEFITS</text>
+  <circle cx="1195" cy="580" r="35" fill="#e5f3e4"/><path d="m1178 580 12 12 24-27" fill="none" stroke="#176044" stroke-width="6" stroke-linecap="round"/><text x="1260" y="575" class="label">Accurate marks</text><text x="1260" y="599" class="tiny">Automatic calculations</text>
+  <circle cx="1195" cy="690" r="35" fill="#e5f3e4"/><path d="M1177 691h36m-18-18v36" stroke="#176044" stroke-width="6" stroke-linecap="round"/><text x="1260" y="685" class="label">Easy updates</text><text x="1260" y="709" class="tiny">Manual or Excel entry</text>
+  <circle cx="1195" cy="800" r="35" fill="#e5f3e4"/><path d="M1195 778v35m0 0 13-13m-13 13-13-13M1177 824h36" fill="none" stroke="#176044" stroke-width="5" stroke-linecap="round"/><text x="1260" y="795" class="label">Ready report</text><text x="1260" y="819" class="tiny">Downloadable Excel sheet</text>
+  <text x="1322" y="864" text-anchor="middle" class="tiny">The system reduces repetitive calculations and</text><text x="1322" y="883" text-anchor="middle" class="tiny">helps faculty prepare accurate results quickly.</text><text x="1322" y="902" text-anchor="middle" class="tiny">It provides a consistent process for classroom</text><text x="1322" y="921" text-anchor="middle" class="tiny">marks entry, validation, and report generation.</text>
+  <text x="800" y="1035" text-anchor="middle" class="sub">COURSE FILE MANAGEMENT • MARKS MADE SIMPLE</text>
+</svg>
